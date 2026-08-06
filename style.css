@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    min-height: 100vh;
+}
+
+/* 🔷 CENTER BOX (LOGIN / REGISTER / CONFIRMATION) */
+.container {
+    width: 380px;
+    background: rgb(247, 245, 245);  
+    color: #333;
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* 🔷 INPUT FIELDS */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+}
+
+/* 🔷 BUTTONS */
+button {
+    width: 90%;
+    padding: 10px;
+    background: linear-gradient(45deg, #ff4b2b, #ff416c);
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* 🔷 LINKS */
+a {
+    color: #764ba2;
+    text-decoration: none;
+}
+
+/* ========================= */
+/* 🔷 DASHBOARD HEADER */
+/* ========================= */
+
+h1, h2 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* 🔷 EVENT CARDS (STUDENT DASHBOARD) */
+.card {
+    background: rgb(250, 248, 248);  
+    color: #333;
+    width: 260px;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* 🔷 SUCCESS MESSAGE BOX */
+.success {
+    width: 350px;
+    margin: 80px auto;
+    padding: 20px;
+    background: #d4edda;
+    color: #155724;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* 🔷 ADMIN TABLE */
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #667eea;
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* 🔷 DASHBOARD BUTTON AREA */
+.dashboard-actions {
+    text-align: center;
+    margin: 20px;
+}
+
+.dashboard-actions button {
+    width: auto;
+    padding: 10px 20px;
+    margin: 5px;
+}
+.success {
+    width: 400px;
+    margin: 80px auto;
+    padding: 25px;
+    background: linear-gradient(45deg, #a8ff78, #78ffd6);
+    color: #000;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+hr {
+    width: 80%;
+    margin: 20px auto;
+    border: 1px solid white;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #667eea;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+}
+.success {
+    width: 400px;
+    margin: 100px auto;
+    padding: 30px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    animation: pop 0.5s ease-in-out;
+}
+
+.success h1 {
+    margin-bottom: 10px;
+}
+
+.success button {
+    margin-top: 15px;
+    background: white;
+    color: #0072ff;
+    font-weight: bold;
+}
+@keyframes pop {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* EVENTS GRID */
+.events-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* EVENT CARD */
+.card{
+    width: 260px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background: white;
+    border-radius: 10px;
+    display: inline-block;
+    margin: 15px;
+    vertical-align: top;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    text-align: left;
+}
+
+/* Hover effect */
+.card:hover{
+    transform: scale(1.05);
+}
+/* FIX EVENT CARDS ALIGNMENT */
+.events-container{
+    text-align: center;
+}
+
+.events-container .card{
+    display: inline-block;
+    width: 260px;   /* fixed width */
+    margin: 10px;
+    vertical-align: top;
+}
+body{
+    background: linear-gradient(to right, #667eea, #764ba2);
+}
+
